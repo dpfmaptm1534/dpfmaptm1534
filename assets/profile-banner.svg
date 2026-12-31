@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" role="img" aria-labelledby="title desc">
+<title id="title">JAEWON LEE — Software Engineer</title><desc id="desc">Backend engineering, reliable systems and automation</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101c27"/><stop offset="1" stop-color="#152c38"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e2f1ed" stroke-opacity=".045"/></pattern></defs>
+<rect x="0" y="0" width="1120" height="284" rx="20" fill="url(#bg)"/>
+<rect width="1120" height="284" rx="20" fill="url(#grid)"/>
+<path d="M820 0V284" stroke="#a5f0ce" stroke-opacity=".17"/>
+<rect x="38" y="35" width="56" height="56" rx="12" fill="none" stroke="#a5f0ce" stroke-width="2"/>
+<path d="M69 48V69Q69 80 57 80H52V73H57Q62 73 62 68V48ZM75 48H81V73H88V80H75Z" fill="#a5f0ce"/>
+<text x="111" y="59" fill="#a5f0ce" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.8">SOFTWARE ENGINEER</text>
+<text x="111" y="83" fill="#b3c4c9" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.2">BACKEND / SYSTEMS / AUTOMATION</text>
+<text x="38" y="153" fill="#f4f8f7" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.8">JAEWON LEE</text>
+<text x="39" y="192" fill="#c0d2d4" font-family="Arial,sans-serif" font-size="24">Building software for real-world operations.</text>
+<text x="39" y="244" fill="#a5f0ce" font-family="monospace" font-size="15">JAVA  ·  SPRING BOOT  ·  POSTGRESQL  ·  PYTHON</text>
+<g transform="translate(850 38)" fill="none" stroke="#a5f0ce" stroke-width="2">
+<rect x="0" y="0" width="192" height="54" rx="8" fill="#a5f0ce" fill-opacity=".04"/>
+<rect x="0" y="76" width="192" height="54" rx="8" fill="#a5f0ce" fill-opacity=".04"/>
+<rect x="0" y="152" width="192" height="54" rx="8" fill="#a5f0ce" fill-opacity=".04"/>
+<path d="M96 54V76M96 130V152" stroke-dasharray="3 4"/>
+<circle cx="19" cy="27" r="4" fill="#a5f0ce"/><circle cx="19" cy="103" r="4" fill="#a5f0ce"/><circle cx="19" cy="179" r="4" fill="#a5f0ce"/>
+</g><g font-family="monospace" font-size="15" fill="#d4e9e5"><text x="882" y="70">COLLECT</text><text x="882" y="146">PROCESS</text><text x="882" y="222">DELIVER</text></g>
+</svg>
